@@ -1,0 +1,35 @@
+{
+  "name": "locale-utils",
+  "version": "0.1.0",
+  "description": "A lightweight utility for handling locales and common formatting tasks.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "locale",
+    "i18n",
+    "formatting",
+    "intl",
+    "dates",
+    "numbers",
+    "utility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brandonhimpfen/locale-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brandonhimpfen/locale-utils/issues"
+  },
+  "homepage": "https://github.com/brandonhimpfen/locale-utils#readme",
+  "author": "Brandon Himpfen",
+  "license": "MIT"
+}
